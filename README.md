@@ -1,7 +1,5 @@
 # BairroDelivery
 
-# BairroDelivery
-
 ## Sobre o projeto
 
 O BairroDelivery é uma proposta de plataforma de delivery regional, desenvolvida com o objetivo de conectar clientes, pequenos restaurantes e entregadores de uma mesma região.
