@@ -1,0 +1,35 @@
+
+name: Validacao e Entrega da Documentacao
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Obter arquivos do repositorio
+        uses: actions/checkout@v4
+
+      - name: Verificar estrutura do projeto
+        run: |
+          test -f README.md
+          test -d documentos
+          test -d diagramas
+          test -d planejamento
+          echo "Estrutura do projeto validada!"
+
+      - name: Empacotar documentacao
+        run: |
+          zip -r BairroDelivery-documentacao.zip \
+            README.md documentos diagramas planejamento
+
+      - name: Disponibilizar pacote
+        uses: actions/upload-artifact@v4
+        with:
+          name: BairroDelivery-documentacao
+          path: BairroDelivery-documentacao.zip
