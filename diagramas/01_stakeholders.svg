@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="363.06pt" height="261pt" viewBox="0 0 363.06 261" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T14:36:04.286182</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 261 
+L 363.06 261 
+L 363.06 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 37.3986 224.055 
+L 188.5608 224.055 
+L 188.5608 125.82225 
+L 37.3986 125.82225 
+z
+" clip-path="url(#p4053dc82e7)" style="fill: #ffffff; stroke: #555555; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 188.5608 224.055 
+L 339.723 224.055 
+L 339.723 125.82225 
+L 188.5608 125.82225 
+z
+" clip-path="url(#p4053dc82e7)" style="fill: #ffffff; stroke: #555555; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 37.3986 125.82225 
+L 188.5608 125.82225 
+L 188.5608 27.5895 
+L 37.3986 27.5895 
+z
+" clip-path="url(#p4053dc82e7)" style="fill: #ffffff; stroke: #555555; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 188.5608 125.82225 
+L 339.723 125.82225 
+L 339.723 27.5895 
+L 188.5608 27.5895 
+z
+" clip-path="url(#p4053dc82e7)" style="fill: #ffffff; stroke: #555555; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans'; text-anchor: middle" x="112.9797" y="42.24645" transform="rotate(-0 112.9797 42.24645)">MANTER SATISFEITOS</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans'; text-anchor: middle" x="264.1419" y="42.24645" transform="rotate(-0 264.1419 42.24645)">ACOMPANHAR DE PERTO</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'Liberation Sans'" transform="translate(66.845325 78.406137)">Nenhum participante</text>
+    <text style="font-size: 10px; font-family: 'Liberation Sans'" transform="translate(54.894544 89.177388)">classificado nesta posição</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10.5px; font-family: 'Liberation Sans'" transform="translate(209.869205 71.909606)">Restaurantes parceiros</text>
+    <text style="font-size: 10.5px; font-family: 'Liberation Sans'" transform="translate(231.756783 85.502184)">Administrador</text>
+    <text style="font-size: 10.5px; font-family: 'Liberation Sans'" transform="translate(236.13233 99.094763)">Professores</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans'; text-anchor: middle" x="112.9797" y="140.4792" transform="rotate(-0 112.9797 140.4792)">MONITORAR</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans'; text-anchor: middle" x="264.1419" y="140.4792" transform="rotate(-0 264.1419 140.4792)">MANTER INFORMADOS</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'Liberation Sans'" transform="translate(66.845325 176.638887)">Nenhum participante</text>
+    <text style="font-size: 10px; font-family: 'Liberation Sans'" transform="translate(54.894544 187.410137)">classificado nesta posição</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10.5px; font-family: 'Liberation Sans'" transform="translate(245.175455 175.379395)">Clientes</text>
+    <text style="font-size: 10.5px; font-family: 'Liberation Sans'" transform="translate(232.623853 188.971973)">Entregadores</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 11px; font-family: 'Liberation Sans'" transform="translate(16.689951 149.364828) rotate(-90)">Influência</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9px; font-family: 'Liberation Sans'" transform="translate(31.992064 41.931) rotate(-90)">Alta</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9px; font-family: 'Liberation Sans'" transform="translate(31.992064 221.24475) rotate(-90)">Baixa</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 11px; font-family: 'Liberation Sans'; text-anchor: middle" x="188.5608" y="248.06745" transform="rotate(-0 188.5608 248.06745)">Interesse no projeto</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9px; font-family: 'Liberation Sans'; text-anchor: start" x="42.6717" y="235.9053" transform="rotate(-0 42.6717 235.9053)">Baixo</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9px; font-family: 'Liberation Sans'; text-anchor: end" x="334.4499" y="235.9053" transform="rotate(-0 334.4499 235.9053)">Alto</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p4053dc82e7">
+   <rect x="5.76" y="5.76" width="351.54" height="249.48"/>
+  </clipPath>
+ </defs>
+</svg>
