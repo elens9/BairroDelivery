@@ -1,35 +1,43 @@
-
-name: Validacao e Entrega da Documentacao
+name: Validação e Entrega da Documentação
 
 on:
   push:
     branches: [main]
   pull_request:
     branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: documentacao-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   validar:
+    name: Validar e empacotar documentação
     runs-on: ubuntu-latest
+    timeout-minutes: 5
 
     steps:
-      - name: Obter arquivos do repositorio
+      - name: Obter arquivos do repositório
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
-      - name: Verificar estrutura do projeto
-        run: |
-          test -f README.md
-          test -d documentos
-          test -d diagramas
-          test -d planejamento
-          echo "Estrutura do projeto validada!"
+      - name: Validar arquivos e links internos
+        run: python3 .github/scripts/validar_documentacao.py
 
-      - name: Empacotar documentacao
+      - name: Empacotar documentação
         run: |
           zip -r BairroDelivery-documentacao.zip \
-            README.md documentos diagramas planejamento
+            README.md CONTRIBUTING.md documentos diagramas planejamento .github
 
       - name: Disponibilizar pacote
         uses: actions/upload-artifact@v4
         with:
           name: BairroDelivery-documentacao
           path: BairroDelivery-documentacao.zip
+          if-no-files-found: error
+          retention-days: 90
